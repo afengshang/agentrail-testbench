@@ -1,0 +1,28 @@
+{
+  "scenario_id": "risk-rejected",
+  "symbol": "BTCUSDT",
+  "starting_balance": "10000",
+  "candles": [
+    {
+      "timestamp": "2026-01-01T00:00:00Z",
+      "open": "95000",
+      "high": "96000",
+      "low": "94000",
+      "close": "96000",
+      "volume": "15"
+    }
+  ],
+  "decision": {
+    "decision_id": "decision-risk-rejected",
+    "action": "BUY",
+    "quantity": "0.1",
+    "stop_loss": "95000",
+    "rationale": "must be rejected by the notional cap"
+  },
+  "risk_policy": {
+    "allowed_actions": ["BUY"],
+    "max_notional": "2000",
+    "max_loss_pct": "2.0",
+    "fee_bps": "10"
+  }
+}

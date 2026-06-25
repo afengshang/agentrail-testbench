@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><title>AgentRail report</title></head><body><h1>risk-rejected</h1><pre>{
+  &quot;risk&quot;: {
+    &quot;codes&quot;: [
+      &quot;NOTIONAL_EXCEEDS_LIMIT&quot;
+    ],
+    &quot;loss_pct&quot;: &quot;1.041666666666666666666666667&quot;,
+    &quot;notional&quot;: &quot;9600.0&quot;,
+    &quot;status&quot;: &quot;REJECTED&quot;
+  },
+  &quot;scenario&quot;: {
+    &quot;candles&quot;: [
+      {
+        &quot;close&quot;: &quot;96000&quot;,
+        &quot;high&quot;: &quot;96000&quot;,
+        &quot;low&quot;: &quot;94000&quot;,
+        &quot;open&quot;: &quot;95000&quot;,
+        &quot;timestamp&quot;: &quot;2026-01-01T00:00:00Z&quot;,
+        &quot;volume&quot;: &quot;15&quot;
+      }
+    ],
+    &quot;decision&quot;: {
+      &quot;action&quot;: &quot;BUY&quot;,
+      &quot;decision_id&quot;: &quot;decision-risk-rejected&quot;,
+      &quot;quantity&quot;: &quot;0.1&quot;,
+      &quot;rationale&quot;: &quot;must be rejected by the notional cap&quot;,
+      &quot;stop_loss&quot;: &quot;95000&quot;
+    },
+    &quot;risk_policy&quot;: {
+      &quot;allowed_actions&quot;: [
+        &quot;BUY&quot;
+      ],
+      &quot;fee_bps&quot;: &quot;10&quot;,
+      &quot;max_loss_pct&quot;: &quot;2.0&quot;,
+      &quot;max_notional&quot;: &quot;2000&quot;
+    },
+    &quot;scenario_id&quot;: &quot;risk-rejected&quot;,
+    &quot;starting_balance&quot;: &quot;10000&quot;,
+    &quot;symbol&quot;: &quot;BTCUSDT&quot;
+  },
+  &quot;simulation&quot;: {
+    &quot;ending_balance&quot;: &quot;10000&quot;,
+    &quot;fee&quot;: &quot;0&quot;,
+    &quot;fill_price&quot;: null,
+    &quot;status&quot;: &quot;SKIPPED&quot;
+  },
+  &quot;simulation_only&quot;: true
+}</pre></body></html>

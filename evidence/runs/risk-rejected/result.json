@@ -1,0 +1,47 @@
+{
+  "risk": {
+    "codes": [
+      "NOTIONAL_EXCEEDS_LIMIT"
+    ],
+    "loss_pct": "1.041666666666666666666666667",
+    "notional": "9600.0",
+    "status": "REJECTED"
+  },
+  "scenario": {
+    "candles": [
+      {
+        "close": "96000",
+        "high": "96000",
+        "low": "94000",
+        "open": "95000",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "volume": "15"
+      }
+    ],
+    "decision": {
+      "action": "BUY",
+      "decision_id": "decision-risk-rejected",
+      "quantity": "0.1",
+      "rationale": "must be rejected by the notional cap",
+      "stop_loss": "95000"
+    },
+    "risk_policy": {
+      "allowed_actions": [
+        "BUY"
+      ],
+      "fee_bps": "10",
+      "max_loss_pct": "2.0",
+      "max_notional": "2000"
+    },
+    "scenario_id": "risk-rejected",
+    "starting_balance": "10000",
+    "symbol": "BTCUSDT"
+  },
+  "simulation": {
+    "ending_balance": "10000",
+    "fee": "0",
+    "fill_price": null,
+    "status": "SKIPPED"
+  },
+  "simulation_only": true
+}

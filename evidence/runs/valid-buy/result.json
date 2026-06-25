@@ -1,0 +1,54 @@
+{
+  "risk": {
+    "codes": [],
+    "loss_pct": "1.562500",
+    "notional": "960.00",
+    "status": "APPROVED"
+  },
+  "scenario": {
+    "candles": [
+      {
+        "close": "95500",
+        "high": "96000",
+        "low": "94000",
+        "open": "95000",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "volume": "12"
+      },
+      {
+        "close": "96000",
+        "high": "96100",
+        "low": "95000",
+        "open": "95500",
+        "timestamp": "2026-01-01T01:00:00Z",
+        "volume": "15"
+      }
+    ],
+    "decision": {
+      "action": "BUY",
+      "decision_id": "decision-valid-buy",
+      "quantity": "0.01",
+      "rationale": "fixture-only decision",
+      "stop_loss": "94500"
+    },
+    "risk_policy": {
+      "allowed_actions": [
+        "BUY",
+        "HOLD"
+      ],
+      "fee_bps": "10",
+      "max_loss_pct": "2.0",
+      "max_notional": "2000"
+    },
+    "scenario_id": "valid-buy",
+    "starting_balance": "10000",
+    "symbol": "BTCUSDT"
+  },
+  "simulation": {
+    "ending_balance": "9999.04",
+    "fee": "0.96",
+    "fill_price": "96000",
+    "status": "SIMULATED"
+  },
+  "simulation_only": true
+}

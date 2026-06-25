@@ -1,0 +1,8 @@
+{
+  "files": {
+    "report.html": "85b9cb9582a742bf07f06edef9ab2bcfc82f01cb4a550f8c7ecb688f99244a93",
+    "result.json": "338156b32315046f90d51532f1a34059ad649abfd2c6e2683b9f31bbd2f1904c"
+  },
+  "scenario_id": "valid-buy",
+  "simulation_only": true
+}
