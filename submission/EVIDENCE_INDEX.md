@@ -19,4 +19,10 @@ python -m agentrail report evidence/runs/valid-buy/result.json --output evidence
 
 ## Public URL mapping
 
-Pending GitHub release verification.
+| Material | Public URL |
+| --- | --- |
+| Repository | https://github.com/afengshang/agentrail-testbench |
+| README | https://raw.githubusercontent.com/afengshang/agentrail-testbench/main/README.md |
+| `valid-buy` manifest | https://raw.githubusercontent.com/afengshang/agentrail-testbench/main/evidence/runs/valid-buy/evidence-manifest.json |
+| `risk-rejected` manifest | https://raw.githubusercontent.com/afengshang/agentrail-testbench/main/evidence/runs/risk-rejected/evidence-manifest.json |
+| Submission description | https://raw.githubusercontent.com/afengshang/agentrail-testbench/main/submission/SUBMISSION.md |

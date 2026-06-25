@@ -38,6 +38,6 @@ real exchange execution, user adoption or investment performance.
 
 | Item | Status | Link |
 | --- | --- | --- |
-| GitHub repository | pending verification | pending |
+| GitHub repository | verified public | https://github.com/afengshang/agentrail-testbench |
 | Web deployment | not required | local CLI demo |
 | Demo video | optional | script included in `submission/DEMO_VIDEO_SCRIPT.md` |
